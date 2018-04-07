@@ -1,3 +1,5 @@
+# Coineqt Exchange API
+
 The exchange API is a comprehensive GraphQL API that allows you to securely manage and facilitate your online payment needs.
 
 A GraphQL API provides predicable and self-documented methods that removes the complexity and/or the bloat that often comes with implementing traditional REST, SOAP or XML driven APIs.
