@@ -15,13 +15,13 @@ A GraphQL API provides predicable and self-documented methods that removes the c
 
 # Deposit flow
 
-When a customer wants to cash-out to an exchange, CointEqt will call the exchange API to do a transfer between CoinEqt exchange account and the customer exchange account.
+When a customer wants to cash-out to an exchange, CointEqt will call the exchange API to do a transfer between Coineqt exchange account and the customer exchange account.
 
 # Withdraw flow
 
-When a customer wants to top-up his eWallet using an exchange, what he will do is a cash-out in the exchange platform, and the exchange will transfer the customer funds to CoinEqt exchange account.
+When a customer wants to top-up his eWallet using an exchange, what he will do is a cash-out in the exchange platform, and the exchange will transfer the customer funds to Coineqt exchange account.
 
-CoinEqt will then poll the exchange to detect these transfers so that the customer wallet can be topped up, or the exchange can do a simple CoinEqt API call to notify that this transfer was done.
+Coineqt will then poll the exchange to detect these transfers so that the customer wallet can be topped up, or the exchange can do a simple Coineqt API call to notify that this transfer was done.
 
 ## Mutation
 
@@ -56,4 +56,4 @@ Name      | Type     | Description
 
 ## Output
 
-This API will return the created transaction object in the CoinEqt platform, which means any field can be selected from said object.
+This API will return the created transaction object in the Coineqt platform, which means any field can be selected from said object.
