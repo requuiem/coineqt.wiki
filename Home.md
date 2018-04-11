@@ -17,12 +17,12 @@ A GraphQL API provides predicable and self-documented methods that removes the c
 
 # Deposit flow
 
-When a customer is making a deposit in the merchant platform, he is effectively making a transfer from his CoinEqt eWallet to the merchant eWallet, which means that the merchant platform will do a withdraw in CoinEqt.
+When a customer is making a deposit in the merchant platform, he is effectively making a transfer from his Coineqt eWallet to the merchant eWallet, which means that the merchant platform will do a withdraw in Coineqt.
 
 1. The merchant platform will need to provide a form for the customer for him to fill in the amount that he wishes to deposit.
-2. After the user selects an amount, the merchant plaform needs to do GraphQL mutation to make a withdraw in CoinEqt.
-3. CoinEqt will then create a transaction in a `pending_approval` status that the customer needs to approve in CoinEqt platform. A URL can be provided to the customer to make this process easier.
-4. After the customer approves or declines this transaction, CoinEqt will make a HTTP POST request to the given `notifyUrl` with the new status of the transaction, so that the merchant can either give balance to the user or ignore depending on whether he approved or declined. The body of the request is a simple JSON object with transaction `id`, `type`, `status` and `amount`. **Do not process this request more than once if you receive it multiple times. Make sure your response is idempotent.**
+2. After the user selects an amount, the merchant plaform needs to do GraphQL mutation to make a withdraw in Coineqt.
+3. Coineqt will then create a transaction in a `pending_approval` status that the customer needs to approve in Coineqt platform. A URL can be provided to the customer to make this process easier.
+4. After the customer approves or declines this transaction, Coineqt will make a HTTP POST request to the given `notifyUrl` with the new status of the transaction, so that the merchant can either give balance to the user or ignore depending on whether he approved or declined. The body of the request is a simple JSON object with transaction `id`, `type`, `status` and `amount`. **Do not process this request more than once if you receive it multiple times. Make sure your response is idempotent.**
 
 ## Mutation
 
@@ -59,17 +59,17 @@ Name        | Type     | Description
 
 ## Output
 
-This API will return the created transaction object in the CoinEqt platform, which means any field can be selected from said object.
+This API will return the created transaction object in the Coineqt platform, which means any field can be selected from said object.
 
 # Withdraw flow
 
-When a customer is making a withdraw in the merchant platform, he is effectively making a transfer from the merchant eWallet to his CoinEqt eWallet, which means that the merchant platform will do a deposit in CoinEqt.
+When a customer is making a withdraw in the merchant platform, he is effectively making a transfer from the merchant eWallet to his Coineqt eWallet, which means that the merchant platform will do a deposit in Coineqt.
 
 *The merchant needs to make sure that it can cover for customer's withdrawals or they will fail.*
 
 1. The merchant platform will need to provide a form for the customer for him to fill in the amount that he wishes to withdraw.
-2. After the user selects an amount, the merchant plaform needs to do GraphQL mutation to make a deposit in CoinEqt.
-3. CoinEqt will then create a transaction in a `completed` status. A URL can be provided to the customer for him to double check the transaction details.
+2. After the user selects an amount, the merchant plaform needs to do GraphQL mutation to make a deposit in Coineqt.
+3. Coineqt will then create a transaction in a `completed` status. A URL can be provided to the customer for him to double check the transaction details.
 
 ## Mutation
 
@@ -104,4 +104,4 @@ Name      | Type     | Description
 
 ## Output
 
-This API will return the created transaction object in the CoinEqt platform, which means any field can be selected from said object.
+This API will return the created transaction object in the Coineqt platform, which means any field can be selected from said object.
